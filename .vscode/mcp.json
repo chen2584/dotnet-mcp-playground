@@ -1,15 +1,9 @@
 {
-    "inputs": [],
-    "servers": {
-        "pokemon-mcp-server": {
-            "type": "stdio",
-            "command": "dotnet",
-            "args": [
-                "run",
-                "--project",
-                "C:\\MyWork\\programming-playground\\dotnet\\dotnet-mcp-playground\\src\\PokemonMcpServer",
-                "--no-build"
-            ]
-        }
-    }
+	"servers": {
+		"pokemon-api-sse": {
+			"url": "http://localhost:3001",
+			"type": "http"
+		}
+	},
+	"inputs": []
 }
