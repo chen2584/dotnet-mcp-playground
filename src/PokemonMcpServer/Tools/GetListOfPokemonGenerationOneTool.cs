@@ -16,8 +16,8 @@ public class GetListOfPokemonGenerationOneTool
     }
 
     [McpServerTool(Name = "GetListOfPokemonGenerationOne")]
-    [Description("Gets a list of pokemon generation one. Limit is 151 by default.")]
-    public async Task<IEnumerable<PokemonListDto>> GetListOfPokemonGenerationOneAsync(int limit = 151)
+    [Description("Gets a list of pokemon generation one. Limit is 20 by default.")]
+    public async Task<IEnumerable<PokemonListDto>> GetListOfPokemonGenerationOneAsync(int limit = 20)
     {
         var httpClient = _httpClientFactory.CreateClient();
         var response = await httpClient.GetFromJsonAsync<PokeListResponse>($"https://pokeapi.co/api/v2/pokemon?limit={limit}");
